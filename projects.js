@@ -3,6 +3,23 @@
 // `embed` is false where the site refuses framing (X-Frame-Options) or nothing is deployed.
 const PROJECTS = [
   {
+    id: 'second-mind', title: "Second Mind", kind: "Local app · Personal knowledge graph", year: 2026, stats: [["121", "tests: 90 Python, 31 JavaScript"], ["1,500", "token default budget per context pack"], ["0", "model calls to browse, search or build a pack"]], summary: "A local, Obsidian-like notes app: a markdown vault on disk, linked notes, SQLite full-text search, a 3D graph and budgeted context packs for any AI.", accent: '#F07855', tagline: "Every AI starts cold. <em>Give them one memory.</em>", media: ["second-mind"], embed: true,
+    concept: 'Every AI starts cold: each chat needs the same context re-explained, and what one model learns never reaches the others. Second Mind keeps that memory on disk as one tree of plain markdown notes rooted at me, and hands each AI only a small, budgeted slice of it. Disk is free and context is costly, so browsing, linking, searching and packing use zero model calls.',
+    live: 'https://shrestha-droid.github.io/second-mind/', repo: 'https://github.com/shrestha-droid/second-mind',
+    blocks: [
+      ['Its own Obsidian', [
+        ['Vault:', 'plain markdown notes in a tree of folder notes, kept in their own git repo that never gets a remote.'],
+        ['App:', 'vanilla JS with a sidebar tree, editor, wiki links, backlinks, search and a 3D holographic graph drawn on Canvas, with dark and light themes and a phone layout.']]],
+      ['Context packs', [
+        ['Budgeted slice:', 'pick a note and get its path from the root, the note and its linked notes, fitted to a token budget (1,500 by default); what does not fit is listed under Left out.'],
+        ['Redacted:', 'sk- keys, GitHub tokens, AWS keys, Slack tokens and PEM private keys are redacted before a pack leaves the app.']]],
+      ['Local by design', [
+        ['Server:', 'Python stdlib only, bound to 127.0.0.1, with a per-install API token (mode 600) and SQLite FTS5 search. Nothing leaves the laptop.'],
+        ['Demo:', 'the live site is a read-only static build on sample notes; the real vault never goes up. Next: an MCP server and a Chrome extension so every AI reads the same memory.']]],
+    ],
+    stack: 'Python (stdlib http.server, sqlite3 FTS5, unittest), vanilla JS ES modules, Canvas 2D, marked, node:test, GitHub Pages',
+  },
+  {
     id: 'arc-agi-2', title: "ARC-AGI-2 Solver", kind: "ARC Prize 2026 · Kaggle + Paper Track", year: 2026, stats: [["30.69", "best public score, #1,090 of 3,578 teams"], ["90% vs 33%", "right when a program passes: enumerated vs LLM-written"], ["448 tok/s", "27B model on four L4 GPUs, up from 146"]], summary: "A Kaggle solver and research paper that measure what passing the examples is really worth for programs, a fine-tuned model and a reasoning LLM.", accent: '#FF4136', tagline: "A passed check is only as good as <em>the space it was searched from.</em>", media: ["arc-agi-2", "arc-agi-2-programs", "arc-agi-2-agent"], embed: false,
     role: 'Project lead (solo) · directing an AI research agent',
     concept: 'My solo entry to ARC Prize 2026. An ARC task can check its own answers: a candidate rule must reproduce every example pair. I measured what that check is worth for each answer source, then built the submission around the result, with enumerated programs, the NVARC model and a Qwen3.8-27B agent sharing 12 offline hours on four L4 GPUs. The findings went to the Paper Track as "Verify Before You Guess".',

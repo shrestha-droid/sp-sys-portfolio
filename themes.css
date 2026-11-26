@@ -95,3 +95,6 @@
 .t-vault-v1 .case section { padding: 1.2rem 1.4rem .6rem; background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); box-shadow: 0 1px 2px #0f172a0d; }
 .t-vault-v1 .case .btn.main { color: #fff; }
 .t-vault-v1 .stats, .t-vault-v1 .stats div { background: #fff; }
+.t-second-mind { --bg:#111214; --panel:#17191C; --fg:#E6E8EC; --soft:#c3c7cf; --muted:#9097A3; --line:#2B2F36; --accent:#F07855; --accent2:#58B8D6; --display:'IBM Plex Sans',system-ui,sans-serif; --body:'Source Serif 4',Georgia,serif; --mono:'IBM Plex Mono',ui-monospace,monospace; --tag-weight:600; --tag-ls:-.03em; --r:8px; }
+.t-second-mind .case section { padding: 1.1rem 1.3rem .5rem; background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); }
+.t-second-mind .stats b { color: var(--accent); font-family: var(--mono); font-variant-numeric: tabular-nums; }
