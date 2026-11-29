@@ -72,11 +72,18 @@
 
   <h2>Projects</h2>
   <div class="item">
+    <div class="row"><span><b>Second Mind (Engram)</b> | <i>Python, SQLite FTS5, MCP, JavaScript, WebGL</i></span><span class="r"><a href="https://shrestha-droid.github.io/second-mind/">shrestha-droid.github.io/second-mind</a></span></div>
+    <ul>
+      <li>Built a local-first AI memory: a markdown vault in git, full-text search and 1,500-token context packs for any model.</li>
+      <li>Shipped an MCP server so Claude, Codex and Gemini share one memory; only Claude edits, others propose to an inbox.</li>
+      <li>Guarded every AI write with version checks, secret redaction and a git commit; covered by 153 automated tests.</li>
+    </ul>
+  </div>
+  <div class="item">
     <div class="row"><span><b>Zero-Trust Vault</b> | <i>TypeScript, WebCrypto, Argon2id (WASM), WebAuthn, Supabase</i></span><span class="r"><a href="https://www.zerotrustvault.in">zerotrustvault.in</a></span></div>
     <ul>
       <li>Designed a zero-knowledge vault where secrets survive a lost key: 4 unlock methods, 2–16 Shamir shards.</li>
       <li>Prevented a known AES-GCM multi-key attack with key commitment, verified by 73 automated tests.</li>
-      <li>Reduced attack surface by isolating keys in a Web Worker; daily CI proves 2 builds are byte-identical.</li>
     </ul>
   </div>
   <div class="item">
@@ -110,7 +117,6 @@
   <ul>
     <li><b>PayPal AI Hackathon 2026:</b> built Branch Pay, 4 AI agents that invoice and collect payment via 10 PayPal endpoints.</li>
     <li><b>NASA Space Apps Challenge 2026:</b> detected 94% (83 of 88) of bright known asteroids in NASA SPHEREx images.</li>
-    <li><b>IEEE SMCS Search &amp; Rescue 2026:</b> collaborated in a 3-person team on a 4-module multi-robot rescue system.</li>
   </ul>
 </main>
 </body>
