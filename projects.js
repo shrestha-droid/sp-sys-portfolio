@@ -3,7 +3,7 @@
 // `embed` is false where the site refuses framing (X-Frame-Options) or nothing is deployed.
 const PROJECTS = [
   {
-    id: 'second-mind', title: "Second Mind", kind: "Local app · Personal knowledge graph", year: 2026, stats: [["121", "tests: 90 Python, 31 JavaScript"], ["1,500", "token default budget per context pack"], ["0", "model calls to browse, search or build a pack"]], summary: "A local, Obsidian-like notes app: a markdown vault on disk, linked notes, SQLite full-text search, a 3D graph and budgeted context packs for any AI.", accent: '#F07855', tagline: "Every AI starts cold. <em>Give them one memory.</em>", media: ["second-mind"], embed: true,
+    id: 'second-mind', title: "Second Mind", kind: "Local app · Personal knowledge graph", year: 2026, stats: [["223", "tests: 183 Python, 40 JavaScript"], ["4", "AI tools wired to one vault over MCP: Claude, Codex, Gemini, Antigravity"], ["0", "model calls to browse, search or build a pack"]], summary: "Engram: a local, Obsidian-like notes app and MCP server. A markdown vault on disk, SQLite full-text search, a 3D graph and budgeted context packs, shared by every AI you use.", accent: '#F07855', tagline: "Every AI starts cold. <em>Give them one memory.</em>", media: ["second-mind"], embed: true,
     concept: 'Every AI starts cold: each chat needs the same context re-explained, and what one model learns never reaches the others. Second Mind keeps that memory on disk as one tree of plain markdown notes rooted at me, and hands each AI only a small, budgeted slice of it. Disk is free and context is costly, so browsing, linking, searching and packing use zero model calls.',
     live: 'https://shrestha-droid.github.io/second-mind/', repo: 'https://github.com/shrestha-droid/second-mind',
     blocks: [
@@ -15,9 +15,16 @@ const PROJECTS = [
         ['Redacted:', 'sk- keys, GitHub tokens, AWS keys, Slack tokens and PEM private keys are redacted before a pack leaves the app.']]],
       ['Local by design', [
         ['Server:', 'Python stdlib only, bound to 127.0.0.1, with a per-install API token (mode 600) and SQLite FTS5 search. Nothing leaves the laptop.'],
-        ['Demo:', 'the live site is a read-only static build on sample notes; the real vault never goes up. Next: an MCP server and a Chrome extension so every AI reads the same memory.']]],
+        ['Demo:', 'the live site is a read-only static build on sample notes; the real vault never goes up.']]],
+      ['One memory, every AI', [
+        ['MCP server:', 'a stdio server (Python stdlib) lets Claude, Codex, Gemini and Antigravity search, read and pack the vault. Claude is the editor; every other agent can only propose, into inbox/ai/<agent>/ for review.'],
+        ['Safe writes:', 'a replace needs the version from read, input with a secret is refused, all output is redacted, and each AI change is its own git commit authored as <agent> via Engram.'],
+        ['Import and connect:', 'scripts/connect_ai.py registers Engram in each AI tool in one command, and other tools\' memory files are imported into the inbox as redacted proposals.']]],
+      ['Federation and relay', [
+        ['Peers:', 'read-only peer vaults, connected by invite string directly or through a relay, with revocable share tokens.'],
+        ['Relay:', 'a multi-tenant FastAPI relay with Google sign-in and share-by-email; proposals from friends land in your inbox, never in your notes.']]],
     ],
-    stack: 'Python (stdlib http.server, sqlite3 FTS5, unittest), vanilla JS ES modules, Canvas 2D, marked, node:test, GitHub Pages',
+    stack: 'Python (stdlib http.server, sqlite3 FTS5, unittest), MCP (stdio), FastAPI relay, vanilla JS ES modules, Canvas 2D, marked, node:test, GitHub Pages',
   },
   {
     id: 'arc-agi-2', title: "ARC-AGI-2 Solver", kind: "ARC Prize 2026 · Kaggle + Paper Track", year: 2026, stats: [["30.69", "best public score, #1,090 of 3,578 teams"], ["90% vs 33%", "right when a program passes: enumerated vs LLM-written"], ["448 tok/s", "27B model on four L4 GPUs, up from 146"]], summary: "A Kaggle solver and research paper that measure what passing the examples is really worth for programs, a fine-tuned model and a reasoning LLM.", accent: '#FF4136', tagline: "A passed check is only as good as <em>the space it was searched from.</em>", media: ["arc-agi-2", "arc-agi-2-programs", "arc-agi-2-agent"], embed: false,
