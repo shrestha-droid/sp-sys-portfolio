@@ -13,7 +13,7 @@
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { background: #2b2b2e; }
   body { font: 400 10pt/1.33 Charter, 'Bitstream Charter', Georgia, serif; color: #000; font-kerning: none; font-variant-ligatures: none; font-feature-settings: 'kern' 0, 'liga' 0; -webkit-font-smoothing: antialiased; }
-  .page { width: 210mm; min-height: 297mm; margin: 28px auto; padding: 11mm 12mm 8mm; background: #fff; box-shadow: 0 20px 60px #0008; }
+  .page { width: 210mm; min-height: 297mm; margin: 28px auto; padding: 10mm 12mm 5mm; background: #fff; box-shadow: 0 20px 60px #0008; }
   a { color: #1c3d7a; text-decoration: underline; text-decoration-thickness: .5pt; text-underline-offset: 1.5pt; }
   header { text-align: center; }
   h1 { font: 700 22pt/1.05 Charter, Georgia, serif; color: #8a1018; }
@@ -21,13 +21,14 @@
   .contact { margin-top: 1pt; font-size: 8.9pt; }
   .contact span { white-space: nowrap; }
   .contact span + span::before { content: '| '; }
-  h2 { margin: 10pt 0 3.5pt; padding-bottom: 1pt; border-bottom: .7pt solid #8a1018; font: 700 10.5pt Charter, Georgia, serif; text-transform: uppercase; color: #8a1018; }
+  h2 { margin: 9pt 0 3pt; padding-bottom: 1pt; border-bottom: .7pt solid #8a1018; font: 700 10.5pt Charter, Georgia, serif; text-transform: uppercase; color: #8a1018; }
   
   .item { margin-top: 6pt; break-inside: avoid; }
   .row { display: flex; justify-content: space-between; gap: 10pt; align-items: baseline; }
   .row b { font-weight: 700; color: #1c3d7a; }
   .row i { font-style: italic; }
   .row .r { flex: none; text-align: right; }
+  .row.sub { margin-top: 3pt; } .row.sub b { color: #000; }
   ul { margin: 1.5pt 0 0 14pt; } li { margin-top: 2.2pt; padding-left: 1pt; } li::marker { color: #8a1018; }
   .skills p { margin-top: 2pt; } .skills b { font-weight: 700; }
   .bar { position: fixed; top: 12px; right: 16px; display: flex; gap: 8px; font: 500 12px system-ui, sans-serif; }
@@ -48,7 +49,7 @@
   </header>
 
   <h2>Summary</h2>
-  <p class="summary">AI systems engineer and founder of Syntrophy, building AI software delivery and security tooling that regulated teams can audit. 15 projects shipped since Jul 2026, 12 of them live, with 1,800+ automated tests across projects.</p>
+  <p class="summary">AI systems engineer and founder of Branch HQ and Orgram: AI software delivery and shared AI memory that teams can audit. 15 projects shipped since Jul 2026, 12 of them live, with 2,000+ automated tests across projects.</p>
 
   <h2>Education</h2>
   <div class="item">
@@ -58,15 +59,8 @@
 
   <h2>Experience</h2>
   <div class="item">
-    <div class="row"><b>AI Product Evaluator (Intern)</b><span class="r">Dec 2026 – Present</span></div>
-    <div class="row"><i>Oxyzen AI</i></div>
-    <ul>
-      <li>Train and evaluate a memory-based AI model, testing the quality of its responses.</li>
-    </ul>
-  </div>
-  <div class="item">
-    <div class="row"><b>Founder &amp; Lead Engineer</b><span class="r">Jul 2026 – Present</span></div>
-    <div class="row"><i>Syntrophy · Branch HQ, AI software delivery for regulated industries</i><i class="r"><a href="https://branchhq.online">branchhq.online</a></i></div>
+    <div class="row"><span><b>Founder &amp; Lead Engineer</b> · <i>Branch HQ and Orgram (own startups)</i></span><span class="r">Jul 2026 – Present</span></div>
+    <div class="row sub"><span><b>Branch HQ</b> · <i>AI software delivery for regulated industries</i></span><i class="r"><a href="https://branchhq.online">branchhq.online</a></i></div>
     <ul>
       <li>Architected a 64,000-line Electron app with 1,567 tests where 6 AI agents build, review and run software.</li>
       <li>Developed a Babel AST security gate that blocks unsafe code; raised OWASP Juice Shop coverage from 5 to 17 of 25.</li>
@@ -74,6 +68,18 @@
       <li>Audited 94 public AI-generated apps with the same scanner and confirmed serious security flaws in 35 (37%).</li>
       <li>Created a tamper-evident audit trail (Ed25519, RFC 3161) of which code AI wrote, verifiable by anyone in 4 checks.</li>
       <li>Integrated 6 LLM providers, from Azure OpenAI to local Ollama; delivered 27 of 32 (84%) unseen builds.</li>
+    </ul>
+    <div class="row sub"><span><b>Orgram</b> · <i>shared memory for teams and their AI</i></span><i class="r"><a href="https://orgram.online">orgram.online</a></i></div>
+    <ul>
+      <li>Built a shared memory where every fact records its owner, source, approver and who may see it (Python, SQLite).</li>
+      <li>Shipped an OAuth 2.1 MCP server (7 tools), tested live with Claude and ChatGPT; each AI sees only its user's facts.</li>
+      <li>Deployed on Render with Google sign-in and per-second Litestream backups to Backblaze B2; 259 automated tests.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="row"><span><b>AI Product Evaluator (Intern)</b> · <i>Oxyzen AI</i></span><span class="r">Dec 2026 – Present</span></div>
+    <ul>
+      <li>Train and evaluate a memory-based AI model, testing the quality of its responses.</li>
     </ul>
   </div>
 
@@ -83,7 +89,6 @@
     <ul>
       <li>Designed a zero-knowledge vault where secrets survive a lost key: 4 unlock methods, 2–16 Shamir shards.</li>
       <li>Prevented a known AES-GCM multi-key attack with key commitment, verified by 73 automated tests.</li>
-      <li>Reduced attack surface by isolating keys in a Web Worker; daily CI proves 2 builds are byte-identical.</li>
     </ul>
   </div>
   <div class="item">
@@ -117,7 +122,6 @@
   <ul>
     <li><b>PayPal AI Hackathon 2026:</b> built Branch Pay, 4 AI agents that invoice and collect payment via 10 PayPal endpoints.</li>
     <li><b>NASA Space Apps Challenge 2026:</b> detected 94% (83 of 88) of bright known asteroids in NASA SPHEREx images.</li>
-    <li><b>IEEE SMCS Search &amp; Rescue 2026:</b> collaborated in a 3-person team on a 4-module multi-robot rescue system.</li>
   </ul>
 </main>
 </body>

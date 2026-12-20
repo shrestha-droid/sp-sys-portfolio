@@ -9,6 +9,7 @@ import collections, datetime, json, os, re, subprocess
 
 HOME = os.path.expanduser('~')
 REPOS = {  # project id in projects.js -> local checkout
+    'second-mind': 'second-mind',
     'arc-agi-2': 'arc-agi-2-solver',
     'branch-pay': 'branch-pay',
     'conclave': 'Documents/Codex/2026-10-24/how-x20/outputs/ai-council-cli',
