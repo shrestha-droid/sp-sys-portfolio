@@ -12,8 +12,8 @@
   @page { size: A4; margin: 0; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { background: #2b2b2e; }
-  body { font: 400 10pt/1.33 Charter, 'Bitstream Charter', Georgia, serif; color: #000; font-kerning: none; font-variant-ligatures: none; font-feature-settings: 'kern' 0, 'liga' 0; -webkit-font-smoothing: antialiased; }
-  .page { width: 210mm; min-height: 297mm; margin: 28px auto; padding: 10mm 12mm 5mm; background: #fff; box-shadow: 0 20px 60px #0008; }
+  body { font: 400 9.8pt/1.27 Charter, 'Bitstream Charter', Georgia, serif; color: #000; font-kerning: none; font-variant-ligatures: none; font-feature-settings: 'kern' 0, 'liga' 0; -webkit-font-smoothing: antialiased; }
+  .page { width: 210mm; min-height: 297mm; margin: 28px auto; padding: 8.5mm 12mm 5mm; background: #fff; box-shadow: 0 20px 60px #0008; }
   a { color: #1c3d7a; text-decoration: underline; text-decoration-thickness: .5pt; text-underline-offset: 1.5pt; }
   header { text-align: center; }
   h1 { font: 700 22pt/1.05 Charter, Georgia, serif; color: #8a1018; }
@@ -21,15 +21,15 @@
   .contact { margin-top: 1pt; font-size: 8.9pt; }
   .contact span { white-space: nowrap; }
   .contact span + span::before { content: '| '; }
-  h2 { margin: 9pt 0 3pt; padding-bottom: 1pt; border-bottom: .7pt solid #8a1018; font: 700 10.5pt Charter, Georgia, serif; text-transform: uppercase; color: #8a1018; }
+  h2 { margin: 7pt 0 2.5pt; padding-bottom: 1pt; border-bottom: .7pt solid #8a1018; font: 700 10.5pt Charter, Georgia, serif; text-transform: uppercase; color: #8a1018; }
   
-  .item { margin-top: 5pt; break-inside: avoid; }
+  .item { margin-top: 4pt; break-inside: avoid; }
   .row { display: flex; justify-content: space-between; gap: 10pt; align-items: baseline; }
   .row b { font-weight: 700; color: #1c3d7a; }
   .row i { font-style: italic; }
   .row .r { flex: none; text-align: right; }
   .row.sub { margin-top: 3pt; } .row.sub b { color: #000; }
-  ul { margin: 1.5pt 0 0 14pt; } li { margin-top: 1.9pt; padding-left: 1pt; } li::marker { color: #8a1018; }
+  ul { margin: 1.5pt 0 0 14pt; } li { margin-top: 1.3pt; padding-left: 1pt; } li::marker { color: #8a1018; }
   .skills p { margin-top: 2pt; } .skills b { font-weight: 700; }
   .bar { position: fixed; top: 12px; right: 16px; display: flex; gap: 8px; font: 500 12px system-ui, sans-serif; }
   .bar a { padding: 8px 12px; border-radius: 6px; background: #fff; color: #111; box-shadow: 0 2px 10px #0006; text-decoration: none; }
@@ -49,12 +49,24 @@
   </header>
 
   <h2>Summary</h2>
-  <p class="summary">AI systems engineer and founder of Branch HQ and Orgram: AI software delivery and shared AI memory that teams can audit. 15 projects shipped since Jul 2026, 12 of them live, with 2,000+ automated tests across projects.</p>
+  <p class="summary">AI systems engineer, open-source contributor (13 pull requests merged into 5 projects) and founder of Branch HQ and Orgram. 17 projects shipped since Jul 2026, 14 of them live, with 2,000+ automated tests across projects.</p>
 
   <h2>Education</h2>
   <div class="item">
-    <div class="row"><b>VIT Bhopal University</b><span class="r">Bhopal, India</span></div>
-    <div class="row"><i>Bachelor of Technology in Computer Science and Engineering</i><i class="r">2025 – 2029</i></div>
+    <div class="row"><span><b>VIT Bhopal University</b> · <i>Bachelor of Technology in Computer Science and Engineering</i></span><i class="r">2025 – 2029</i></div>
+  </div>
+
+  <h2>Open Source</h2>
+  <div class="item">
+    <div class="row"><span><b>13 pull requests merged into 5 projects; 21 more open</b> · <i>as of Dec 2026</i></span><span class="r"><a href="https://github.com/search?q=author%3Ashrestha-droid+is%3Apr+is%3Amerged+-user%3Ashrestha-droid&amp;type=pullrequests">merged pull requests on GitHub</a></span></div>
+    <ul>
+      <li><b>cve-bin-tool</b> (OpenSSF CVE scanner, 1.8k stars) · 6 merged: made it scan packages it silently skipped (<i>-r</i> includes, extras), corrected wrong go.mod and git-URL versions, and added a warning when the NVD vulnerability feed is stale.</li>
+      <li><b>hls4ml</b> (neural networks on FPGAs, 2.3k stars) · 4 merged: fixed silently wrong outputs from PyTorch flatten, squeeze and PReLU (plus an out-of-bounds read); multi-dim LayerNorm, off by up to 4.87, is now rejected.</li>
+      <li><b>macos-UnifiedLogs</b> (Mandiant, part of Google) · 1 merged: fixed two DoS risks (endless read loop, uncapped LZ4).</li>
+      <li><b>Apache Beam</b> (8.7k stars) · 1 merged: fixed a window check that returned True for windows that do not overlap.</li>
+      <li><b>Anchore Grype</b> (vulnerability scanner, 13k stars) · 1 merged: fixed parsing of all-zero JVM versions such as "00".</li>
+      <li><b>Open pull requests include:</b> Metasploit Framework, Sigstore, SPDX, Mandiant capa, FLARE-FLOSS, pvlib and sbi.</li>
+    </ul>
   </div>
 
   <h2>Experience</h2>
@@ -63,17 +75,14 @@
     <div class="row sub"><span><b>Branch HQ</b> · <i>AI software delivery for regulated industries</i></span><i class="r"><a href="https://branchhq.online">branchhq.online</a></i></div>
     <ul>
       <li>Architected a 64,000-line Electron app with 1,567 tests where 6 AI agents build, review and run software.</li>
-      <li>Developed a Babel AST security gate that blocks unsafe code; raised OWASP Juice Shop coverage from 5 to 17 of 25.</li>
-      <li>Validated the gate on 15 open-source codebases (49,000+ files) with 0 false alarms, each finding hand-checked.</li>
+      <li>Developed a Babel AST security gate: OWASP Juice Shop coverage from 5 to 17 of 25, 0 false alarms in 49,000+ files.</li>
       <li>Audited 94 public AI-generated apps with the same scanner and confirmed serious security flaws in 35 (37%).</li>
       <li>Created a tamper-evident audit trail (Ed25519, RFC 3161) of which code AI wrote, verifiable by anyone in 4 checks.</li>
-      <li>Integrated 6 LLM providers, from Azure OpenAI to local Ollama; delivered 27 of 32 (84%) unseen builds.</li>
     </ul>
     <div class="row sub"><span><b>Orgram</b> · <i>shared memory for teams and their AI</i></span><i class="r"><a href="https://orgram.online">orgram.online</a></i></div>
     <ul>
       <li>Built a shared memory where every fact records its owner, source, approver and who may see it (Python, SQLite).</li>
-      <li>Shipped an OAuth 2.1 MCP server (7 tools), tested live with Claude and ChatGPT; each AI sees only its user's facts.</li>
-      <li>Deployed on Render with Google sign-in and per-second Litestream backups to Backblaze B2; 259 automated tests.</li>
+      <li>Shipped an OAuth 2.1 MCP server (7 tools), tested live with Claude and ChatGPT, backed by 259 automated tests.</li>
     </ul>
   </div>
   <div class="item">
@@ -100,29 +109,22 @@
     </ul>
   </div>
 
-  <div class="item">
-    <div class="row"><span><b>ARC-AGI-2 Solver</b> | <i>Python, vLLM, Unsloth, Qwen3 27B, Kaggle GPUs</i></span><span class="r">ARC Prize 2026 · top 31% of 3,578 teams, solo</span></div>
-    <ul>
-      <li>Tripled 27B LLM throughput (146 to 448 tokens/s) on 4 L4 GPUs with vLLM and 4-bit quantization.</li>
-      <li>Measured enumerated programs as 90% accurate vs 33% for LLM-written ones; wrote it up for the Paper Track.</li>
-    </ul>
-  </div>
-
   <h2>Technical Skills</h2>
   <div class="skills">
     <p><b>Languages:</b> Proficient: Python, TypeScript, JavaScript, SQL · Familiar: C++, Java, Go, Rust</p>
     <p><b>CS Fundamentals:</b> Data Structures &amp; Algorithms, Object-Oriented Programming, Operating Systems, System Design</p>
-    <p><b>AI / ML:</b> Agentic AI, multi-agent systems, RAG, vector search, MCP, LLM evaluation, fine-tuning, quantization</p>
-    <p><b>LLM Tooling:</b> vLLM, Ollama, Unsloth, Vercel AI SDK, OpenAI, Anthropic and Gemini APIs, prompt engineering</p>
-    <p><b>Backend &amp; Web:</b> Node.js, Express, FastAPI, REST APIs, Webhooks, React, Tailwind CSS, Electron, WebAssembly</p>
-    <p><b>Data &amp; DevOps:</b> PostgreSQL, Supabase, SQLite, Docker, CI/CD (GitHub Actions), Git, Vitest, Playwright, Vercel, Render</p>
-    <p><b>Security:</b> Zero-trust architecture, threat modeling, AES-GCM, Argon2id, Ed25519, hash chains, Merkle trees, SAST</p>
+    <p><b>AI / ML:</b> multi-agent systems, RAG, vector search, MCP, LLM evaluation, fine-tuning, quantization, vLLM, Ollama, Unsloth</p>
+    <p><b>Web &amp; Data:</b> Node.js, Express, FastAPI, REST APIs, React, Tailwind CSS, Electron, PostgreSQL, Supabase, SQLite</p>
+    <p><b>DevOps &amp; Security:</b> Docker, CI/CD (GitHub Actions), Git, Playwright, threat modeling, AES-GCM, Ed25519, SAST</p>
   </div>
 
   <h2>Hackathons &amp; Competitions</h2>
   <ul>
+    <li><b>ARC Prize 2026:</b> top 31% of 3,578 teams, solo; tripled 27B LLM throughput (146 to 448 tokens/s) on 4 L4 GPUs.</li>
+    <li><b>NASA Space Apps 2026:</b> detected 94% (83 of 88) of bright known asteroids in SPHEREx images; with a 5-person team also built <a href="https://blink-102.vercel.app">Blink 102</a>, a 102-colour infrared blink comparator (Barnard's Star: 10.38"/yr vs 10.39 catalogue).</li>
+    <li><b>ASTRA 2026:</b> built <a href="https://satguard-india.vercel.app">SatGuard India</a>, screening 49 Indian satellites against 2,654 debris objects for disaster response.</li>
+    <li><b>VITB-JHU Health-Hack 2027:</b> built <a href="https://body-twin-plum.vercel.app">Body Twin</a>, which turns a lab report into a 3D body explained in English or Hindi.</li>
     <li><b>PayPal AI Hackathon 2026:</b> built Branch Pay, 4 AI agents that invoice and collect payment via 10 PayPal endpoints.</li>
-    <li><b>NASA Space Apps Challenge 2026:</b> detected 94% (83 of 88) of bright known asteroids in NASA SPHEREx images.</li>
   </ul>
 </main>
 </body>
