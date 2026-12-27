@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shrestha Pandey | AI Systems & Full-Stack Engineer</title>
-    <meta name="description" content="Shrestha Pandey builds AI systems and the software around them: 11 projects, 10 live, from an AI engineering desktop app to NASA Space Apps tools. Every project opens as a dossier you can run.">
-    <meta name="color-scheme" content="dark">
-    <meta name="theme-color" content="#050505">
+    <title>Shrestha Pandey · AI Systems Engineer</title>
+    <meta name="description" content="Shrestha Pandey builds AI systems where being wrong is expensive. Founder of Branch HQ and Orgram, 17 open-source pull requests merged, 16 projects with 2,000+ automated tests.">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#FAF9F5">
     <link rel="canonical" href="https://sp-sys-portfolio.vercel.app/">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Shrestha Pandey · SP_SYS_01">
-    <meta property="og:description" content="AI systems, full-stack, founder. 11 projects, 10 of them live, each a dossier you can boot.">
+    <meta property="og:title" content="Shrestha Pandey · AI Systems Engineer">
+    <meta property="og:description" content="AI systems where being wrong is expensive. Founder of Branch HQ and Orgram; 17 merged open-source pull requests.">
     <meta property="og:url" content="https://sp-sys-portfolio.vercel.app/">
     <meta property="og:image" content="https://sp-sys-portfolio.vercel.app/og.png">
     <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -19,140 +19,137 @@
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Shrestha Pandey","url":"https://sp-sys-portfolio.vercel.app/","email":"mailto:shresthakp07@gmail.com","jobTitle":"AI Systems Engineer, Founder of Branch HQ and Orgram","affiliation":{"@type":"CollegeOrUniversity","name":"VIT Bhopal University"},"sameAs":["https://github.com/shrestha-droid","https://www.linkedin.com/in/shrestha-pandey-7258103aa/","https://www.kaggle.com/shrestha11022007"]}</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="site.css">
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="studio.css">
 </head>
 <body>
-    <a class="skip" href="#ident">Skip to content</a>
-    <div id="boot" aria-hidden="true"></div>
-    <canvas id="bg-canvas" aria-hidden="true"></canvas>
-    <nav class="nodes" id="nodes" aria-label="Projects on the timeline"></nav>
-    <div class="hud" aria-hidden="true"></div>
-    <div class="prog" id="prog" aria-hidden="true"></div>
+    <a class="skip" href="#main">Skip to content</a>
 
-    <header class="bar">
-        <a class="logo" href="#ident"><i></i>SP_SYS_01</a>
-        <nav class="nav" aria-label="Modules">
-            <a href="#projects"><b>01</b>Projects</a>
-            <a href="#telemetry"><b>02</b>Telemetry</a>
-            <a href="#operator"><b>03</b>Operator</a>
-            <a href="#log"><b>04</b>Mission log</a>
-            <a href="#skills"><b>05</b>Capabilities</a>
-            <a href="#comms"><b>06</b>Comms</a>
-        </nav>
-        <div class="stat"><button class="kbtn" id="open-palette" type="button" aria-label="Open the command palette"><kbd>⌘</kbd><kbd>K</kbd></button><span id="clock">--:--:--</span></div>
+    <header class="nav" id="nav">
+        <div class="wrap nav-in">
+            <a class="brand" href="#top" aria-label="Shrestha Pandey, back to top"><span class="brand-mark" aria-hidden="true"></span>Shrestha Pandey</a>
+            <nav class="links" aria-label="Sections">
+                <a href="#work">Work</a>
+                <a href="#open-source">Open source</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <a class="btn btn-ink btn-sm" href="Shrestha-Pandey-CV.pdf" download="Shrestha-Pandey-CV.pdf">Download CV</a>
+        </div>
     </header>
 
-    <main>
-        <section class="hero" id="ident">
-            <div class="hero-copy">
-                <p class="kick mono"><span class="dot" aria-hidden="true"></span><span class="op">Operator SP_1102 <i>/</i></span> Bhopal, IN <i>/</i> <span id="hero-time">IST</span></p>
-                <h1 id="name"><span class="l1">Shrestha</span><span class="l2">Pandey<b>.</b></span></h1>
-                <p class="hero-sub">I build AI systems where <em>being wrong is expensive</em>, and the software around them. Every branch of this timeline is something I shipped; follow one.</p>
-                <div class="cta">
-                    <a class="btn main" href="#projects">Enter the index ↓</a>
-                    <a class="btn" href="Shrestha-Pandey-CV.pdf" download="Shrestha-Pandey-CV.pdf">Download CV</a>
-                    <button class="btn ghost" type="button" data-palette aria-label="Open the command palette"><kbd>⌘</kbd><kbd>K</kbd></button>
+    <main id="main">
+        <section class="hero" id="top">
+            <canvas class="field" id="field" aria-hidden="true"></canvas>
+            <div class="wrap hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span class="dot" aria-hidden="true"></span>AI systems engineer · Bhopal, India</p>
+                    <h1 class="display" id="headline">I build AI systems where <em>being wrong</em> is expensive.</h1>
+                    <p class="lede">Founder of <a href="https://branchhq.online">Branch HQ</a> and <a href="https://orgram.online">Orgram</a>. Seventeen pull requests merged into open-source projects other people depend on. Computer science at VIT Bhopal.</p>
+                    <div class="cta">
+                        <a class="btn btn-ink" href="#work">See the work</a>
+                        <a class="btn btn-ghost" href="#contact">Get in touch <span aria-hidden="true">→</span></a>
+                    </div>
                 </div>
-                <p class="hero-stats mono" id="hero-stats"></p>
+                <figure class="still" id="still" aria-hidden="true">
+                    <svg viewBox="0 0 520 560" role="presentation">
+                        <path class="blob b1" d="M262 70c88 0 168 52 186 140s-14 196-96 246-206 44-262-30S30 280 70 196 174 70 262 70z">
+                            <animate attributeName="d" dur="14s" repeatCount="indefinite" values="M262 70c88 0 168 52 186 140s-14 196-96 246-206 44-262-30S30 280 70 196 174 70 262 70z;M250 84c96-6 176 66 186 152s-36 176-112 222-196 40-246-38S48 266 86 190 154 90 250 84z;M262 70c88 0 168 52 186 140s-14 196-96 246-206 44-262-30S30 280 70 196 174 70 262 70z"/>
+                        </path>
+                        <path class="blob b2" d="M360 300c50 6 86 50 80 102s-56 88-108 82-84-52-78-104 56-86 106-80z">
+                            <animate attributeName="d" dur="11s" repeatCount="indefinite" values="M360 300c50 6 86 50 80 102s-56 88-108 82-84-52-78-104 56-86 106-80z;M356 292c58 0 92 58 84 110s-62 82-112 76-78-60-72-110 42-76 100-76z;M360 300c50 6 86 50 80 102s-56 88-108 82-84-52-78-104 56-86 106-80z"/>
+                        </path>
+                        <circle class="blob b3" cx="150" cy="150" r="46"/>
+                        <g class="ink">
+                            <path class="draw" pathLength="1" d="M250 188C302 186 344 226 344 280S300 374 248 372 156 330 158 278 196 192 258 190"/>
+                            <path class="draw d2 thick" pathLength="1" d="M318 346L398 428"/>
+                            <path class="draw d3" pathLength="1" d="M206 282l30 32 58-70"/>
+                            <path class="draw d4" pathLength="1" d="M356 170l14-18M372 198l22-4M334 158l2-22"/>
+                            <path class="draw d5" pathLength="1" d="M70 470c20-14 44-14 64 0s44 14 64 0 44-14 64 0"/>
+                        </g>
+                    </svg>
+                </figure>
+            </div>
+            <div class="marquee" aria-label="Highlights">
+                <div class="marquee-track" id="marquee"></div>
             </div>
         </section>
 
-        <section class="mod" id="projects">
-            <header><span class="n">01</span><h2>The <em>index</em></h2></header>
-            <p class="note">Hover a target to inspect it; open it for the full dossier, where most can be booted and run in the page. Each dossier wears its project's real identity.</p>
-            <div class="index">
-                <ul class="targets" id="targets"></ul>
-                <aside class="insp brk" id="insp" aria-live="polite"></aside>
-            </div>
-            <noscript><p>The project index needs JavaScript. Everything is also on <a href="https://github.com/shrestha-droid">GitHub</a>.</p></noscript>
-        </section>
+        <section class="section" id="work">
+            <div class="wrap">
+                <header class="sec-head reveal">
+                    <p class="label"><span>01</span> Selected work</p>
+                    <h2 class="h2">Things I've shipped, <em>and the proof behind them.</em></h2>
+                </header>
+                <div class="features" id="features"></div>
 
-        <section class="mod" id="telemetry">
-            <header><span class="n">02</span><h2>By the <em>numbers</em></h2></header>
-            <p class="note" id="tele-note">Counted from the git history of every project in the index, not estimated.</p>
-            <div class="tm-big" id="tm-big"></div>
-            <div class="tm-grid">
-                <figure class="tm-card tm-heat"><figcaption class="mono">Commits per day</figcaption><div id="heat" class="heat" role="img"></div><div class="heat-key mono" aria-hidden="true">less <i></i><i></i><i></i><i></i><i></i> more</div></figure>
-                <figure class="tm-card"><figcaption class="mono">Lines of source by language</figcaption><div id="langs"></div></figure>
-                <figure class="tm-card tm-wide"><figcaption class="mono">Per project · commits and lines of source</figcaption><div id="per"></div></figure>
-            </div>
-        </section>
-
-        <section class="mod" id="operator">
-            <header><span class="n">03</span><h2>The <em>operator</em></h2></header>
-            <div class="about">
-                <div>
-                    <p class="lead">I like problems where <em>being wrong is expensive</em>: security, simulation, and software that has to keep working when nobody is watching.</p>
-                    <p>This year that has meant a desktop app where AI writes the code and every change carries its own proof, a client-side vault that splits secrets between people you trust, a crowd-safety twin for mass gatherings, and two NASA Space Apps entries. I founded Branch HQ, verifiable AI software delivery for regulated industries, and Orgram, a shared memory for teams and their AI.</p>
+                <div class="more reveal">
+                    <h3 class="h3">More work</h3>
+                    <ul class="rows" id="rows"></ul>
                 </div>
-                <div class="facts">
-                    <div class="cell brk"><b id="f-commits">602</b><span>commits across the index</span></div>
-                    <div class="cell brk"><b>2</b><span>NASA Space Apps 2026 entries</span></div>
-                    <div class="cell brk"><b>Year 2</b><span>engineering, VIT Bhopal</span></div>
-                </div>
+            </div>
+            <div class="peek" id="peek" aria-hidden="true"><img alt="" id="peek-img"></div>
+        </section>
+
+        <section class="band" id="numbers">
+            <div class="wrap">
+                <header class="sec-head reveal">
+                    <p class="label"><span>02</span> By the numbers</p>
+                    <h2 class="h2">Counted from git, <em>not estimated.</em></h2>
+                </header>
+                <div class="nums" id="nums"></div>
+                <div class="langs reveal" id="langs"></div>
+                <p class="fine reveal" id="tele-note"></p>
             </div>
         </section>
 
-        <section class="mod" id="log">
-            <header><span class="n">04</span><h2>Mission <em>log</em></h2></header>
-            <ol class="log">
-                <li><span class="when">Jul 2026 – now</span><div><h3>Founder &amp; Lead Engineer, Branch HQ and Orgram</h3><p>Building Branch HQ, where AI-written code is scanned, independently reviewed, run for real and recorded in a tamper-evident audit log before it reaches the repository as a pull request: 64,000 lines, 1,567 test cases. And Orgram, a shared memory where every fact shows who owns it, where it came from and who may see it, live at orgram.online.</p></div></li>
-                <li><span class="when">2026</span><div><h3>NASA Space Apps Challenge</h3><p class="sub">Planet X and SPHEREx // CLPS Lunar Mission Browser</p><p>Two entries. One finds moving objects in SPHEREx all-sky images and grades them against JPL's catalogue; the other compares lunar south-pole landing sites using JPL Horizons data.</p></div></li>
-                <li><span class="when">2026</span><div><h3>Team Terminal 3, IEEE SMCS Search and Rescue Competition</h3><p>A three-person team with a faculty advisor. We built a modular Python system that separates video information extraction, mission planning, multi-robot control and victim detection.</p></div></li>
-                <li><span class="when">Year 2</span><div><h3>VIT Bhopal</h3><p class="sub">Engineering</p><p>Coursework and projects centred on systems architecture, algorithmic problem solving and software dynamics.</p></div></li>
-            </ol>
+        <section class="section" id="open-source">
+            <div class="wrap">
+                <header class="sec-head reveal">
+                    <p class="label"><span>03</span> Open source</p>
+                    <h2 class="h2">Seventeen pull requests merged into tools <em>other people depend on.</em></h2>
+                </header>
+                <ol class="oss" id="oss"></ol>
+                <p class="oss-foot reveal">Open pull requests include Metasploit Framework, Sigstore, SPDX, Mandiant capa, FLARE-FLOSS, pvlib and sbi. <a class="arrow" href="https://github.com/search?q=author%3Ashrestha-droid+is%3Apr+is%3Amerged+-user%3Ashrestha-droid&amp;type=pullrequests">Every merged pull request on GitHub <span aria-hidden="true">↗</span></a></p>
+            </div>
         </section>
 
-        <section class="mod" id="skills">
-            <header><span class="n">05</span><h2>Capa<em>bilities</em></h2></header>
-            <dl class="caps">
-                <div><dt>Languages</dt><dd><span>TypeScript</span><span>JavaScript</span><span>Python</span><span>C++</span></dd></div>
-                <div><dt>Web</dt><dd><span>React</span><span>Next.js</span><span>Vite</span><span>Three.js / WebGL</span></dd></div>
-                <div><dt>Backend</dt><dd><span>Node + Express</span><span>FastAPI</span><span>Supabase</span></dd></div>
-                <div><dt>Systems</dt><dd><span>Electron</span><span>WebAssembly</span><span>Simulation</span><span>NASA / JPL data</span></dd></div>
-                <div><dt>Security</dt><dd><span>WebCrypto</span><span>Argon2id</span><span>Shamir sharing</span><span>WebAuthn</span><span>CSP</span></dd></div>
-                <div><dt>Tooling</dt><dd><span>Vitest</span><span>GitHub Actions</span><span>Vercel</span></dd></div>
-            </dl>
+        <section class="section tint" id="experience">
+            <div class="wrap">
+                <header class="sec-head reveal">
+                    <p class="label"><span>04</span> Experience</p>
+                    <h2 class="h2">Where I work, <em>and what I've won.</em></h2>
+                </header>
+                <div class="roles" id="roles"></div>
+                <h3 class="h3 reveal">Competitions</h3>
+                <div class="wins" id="wins"></div>
+            </div>
         </section>
 
-        <section class="mod" id="comms">
-            <header><span class="n">06</span><h2>Open a <em>channel</em></h2></header>
-            <ul class="comms">
-                <li><a href="mailto:shresthakp07@gmail.com"><span>&gt; mail</span>shresthakp07@gmail.com</a></li>
-                <li><a href="https://github.com/shrestha-droid" target="_blank" rel="noopener"><span>&gt; github</span>shrestha-droid ↗</a></li>
-                <li><a href="https://www.kaggle.com/shrestha11022007" target="_blank" rel="noopener"><span>&gt; kaggle</span>shrestha11022007 ↗</a></li>
-                <li><a href="https://www.linkedin.com/in/shrestha-pandey-7258103aa/" target="_blank" rel="noopener"><span>&gt; linkedin</span>shrestha-pandey ↗</a></li>
-                <li><a href="cv.html"><span>&gt; cv</span>one page, web and PDF</a></li>
-            </ul>
+        <section class="section contact" id="contact">
+            <div class="wrap contact-in reveal">
+                <p class="label"><span>05</span> Contact</p>
+                <h2 class="display display-sm">Have something that has to be right? <em>Let's talk.</em></h2>
+                <a class="mail" href="mailto:shresthakp07@gmail.com">shresthakp07@gmail.com <span aria-hidden="true">→</span></a>
+                <ul class="socials">
+                    <li><a href="https://github.com/shrestha-droid">GitHub</a></li>
+                    <li><a href="https://www.linkedin.com/in/shrestha-pandey-7258103aa/">LinkedIn</a></li>
+                    <li><a href="https://www.kaggle.com/shrestha11022007">Kaggle</a></li>
+                    <li><a href="cv.html">CV</a></li>
+                </ul>
+            </div>
         </section>
-
-        <p class="end"><a href="cv.html">Read the CV online</a> · <a href="Shrestha-Pandey-CV.pdf" download="Shrestha-Pandey-CV.pdf">PDF</a><br>// end of transmission<br>© Shrestha Pandey</p>
     </main>
 
-    <footer class="foot" aria-hidden="true">
-        <span id="coords">X 0.00 · Y 0.00</span>
-        <span><kbd>⌘</kbd><kbd>K</kbd> commands · <kbd>/</kbd><kbd>/</kbd><kbd>/</kbd> shell</span>
+    <footer class="foot">
+        <div class="wrap foot-in">
+            <span>© <span id="year">2026</span> Shrestha Pandey</span>
+            <span>Bhopal, India</span>
+        </div>
     </footer>
-
-    <dialog id="palette" aria-label="Command palette">
-        <form method="dialog" class="pal">
-            <label class="pal-in"><span aria-hidden="true">›</span><input id="pal-q" placeholder="Jump to a project, open a live site, run an action…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="pal-list" aria-autocomplete="list"></label>
-            <ul id="pal-list" role="listbox"></ul>
-            <p class="pal-foot mono"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>↵</kbd> run</span><span><kbd>esc</kbd> close</span></p>
-        </form>
-    </dialog>
-
-    <div id="cli" role="dialog" aria-label="Shell">
-        <header>SECURE SHELL // SP_SYS_01 // ESC TO CLOSE</header>
-        <div id="cli-out"></div>
-        <label><span>root@SP_SYS:~#</span><input id="cli-in" autocomplete="off" spellcheck="false" aria-label="Shell input"></label>
-    </div>
 
     <script src="projects.js"></script>
     <script src="telemetry.js"></script>
-    <script src="fx.js"></script>
-    <script src="home.js"></script>
-    <script src="extras.js"></script>
+    <script src="studio.js"></script>
 </body>
 </html>
