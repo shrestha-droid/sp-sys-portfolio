@@ -106,6 +106,7 @@
     ];
     $('#wins').innerHTML = WINS.map(([k, h, p, c]) => `<article class="win reveal" style="--c:${c}"><p class="k">${k}</p><h4>${h}</h4><p>${p}</p></article>`).join('');
 
+    if (calm) document.querySelectorAll('animate').forEach(a => a.remove());
     $('#year').textContent = new Date().getFullYear();
 
     // ---------- Headline: split into words so they can rise in ----------
