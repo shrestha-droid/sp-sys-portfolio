@@ -1,4 +1,4 @@
-/* Home page. Ink on paper, one serif, one sans, hairlines. Only motion: startup frames widen on scroll. Follows the system theme. */
+/* Home page. Ink on paper, one serif, one sans, hairlines. Only motion: startup frames widen on scroll, menu links glide. Follows the system theme. */
 :root {
     color-scheme: light dark;
     --paper: #FAF9F6; --tint: #F1EFE8; --ink: #1C1A18; --soft: #5E5A53; --line: #E0DCD2;
@@ -10,6 +10,7 @@
 }
 * { box-sizing: border-box; margin: 0; }
 html { scroll-behavior: smooth; scroll-padding-top: 96px; -webkit-text-size-adjust: 100%; }
+[tabindex="-1"]:focus { outline: none; }
 body { background: var(--paper); color: var(--ink); font: 400 17px/1.55 var(--sans); -webkit-font-smoothing: antialiased; }
 a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); transition: text-decoration-color .15s; }
 a:hover { text-decoration-color: currentColor; }
