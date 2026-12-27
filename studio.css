@@ -42,19 +42,24 @@ h3 { font-size: 17px; font-weight: 600; line-height: 1.4; letter-spacing: -.005e
 .intro { color: var(--soft); margin: -12px 0 32px; }
 .intro a { color: var(--ink); white-space: nowrap; }
 
+@property --clip { syntax: "<number>"; inherits: true; initial-value: 1; }
+@property --glide { syntax: "<number>"; inherits: false; initial-value: 1; }
 /* Full-bleed frames, clipped to the page column. Scrolling to one opens the clip to the full window width. */
 .cards { display: grid; gap: 24px; }
-.card { --edge: max(24px, (100% - 1120px) / 2); --pad: 56px; background: var(--tint); clip-path: inset(0 var(--edge) round 16px); padding: var(--pad) calc(var(--edge) + var(--pad)); display: grid; grid-template-columns: 5fr 9fr; gap: 56px; align-items: center; }
+.card { --edge: max(24px, (100% - 1120px) / 2); --pad: 56px; position: relative; padding: var(--pad) calc(var(--edge) + var(--pad)); display: grid; grid-template-columns: 5fr 9fr; gap: 56px; align-items: center; }
+.card::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--tint); --glide: var(--clip); clip-path: inset(0 calc(max(24px, (100% - 1120px) / 2) * var(--glide)) round calc(16px * var(--glide))); }
 .card img { border-radius: 8px; order: 1; }
 .card h3 { font: 400 36px/1.15 var(--serif); letter-spacing: -.018em; margin-bottom: 14px; }
 .card p { color: var(--soft); text-wrap: pretty; }
 .card .facts { color: var(--ink); margin: 18px 0 20px; }
 @media (prefers-reduced-motion: no-preference) {
     @supports (animation-timeline: view()) {
-        .card { animation: widen linear both; animation-timeline: view(); animation-range: entry 40% cover 50%; }
+        /* The scroll sets --clip; --glide eases after it, so wheel notches don't show as steps. */
+        .card { animation: widen ease-in-out both; animation-timeline: view(); animation-range: entry 10% cover 50%; }
+        .card::before { transition: --glide .5s cubic-bezier(.2, .7, .3, 1); }
     }
 }
-@keyframes widen { to { clip-path: inset(0 0 round 0); } }
+@keyframes widen { to { --clip: 0; } }
 .links { display: flex; flex-wrap: wrap; gap: 4px 24px; }
 .links a { color: var(--ink); padding: 8px 0; }
 
