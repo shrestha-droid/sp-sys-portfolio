@@ -32,6 +32,39 @@
         frame = requestAnimationFrame(tick);
     }));
 
+    // Receipt printer: feeds the slip out one line at a time, like the real thing. Runs once on view, again on tap.
+    const press = $('.press'), slip = $('.slip'), printer = $('.printer');
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        let feed, smile;
+        const load = () => {
+            const full = slip.offsetHeight, at = [[0, full]];
+            let ms = 300;
+            at.push([ms, full]);
+            [...slip.children].forEach((li, i, all) => {
+                const left = i === all.length - 1 ? 0 : full - li.offsetTop - li.offsetHeight;
+                at.push([ms += 90 + li.offsetHeight * 5, left], [ms += 110, left]);
+            });
+            feed?.cancel();
+            feed = slip.animate(at.map(([t, y]) => ({ offset: t / ms, transform: `translateY(${y}px)` })), { duration: ms, fill: 'backwards' });
+            feed.pause();
+        };
+        const print = () => {
+            clearTimeout(smile);
+            press.classList.remove('done');
+            press.classList.add('printing');
+            feed.onfinish = () => {
+                press.classList.replace('printing', 'done');
+                smile = setTimeout(() => press.classList.remove('done'), 1800);
+            };
+            feed.play();
+        };
+        load();
+        printer.disabled = false;
+        printer.addEventListener('click', () => { seen.disconnect(); load(); print(); });
+        const seen = new IntersectionObserver(([e]) => { if (e.isIntersecting) { seen.disconnect(); print(); } }, { threshold: .5 });
+        seen.observe(printer);
+    }
+
     if (typeof TELEMETRY === 'undefined') return;
     const t = TELEMETRY.totals;
     $('#nums').innerHTML = [[t.projects, 'projects'], [t.commits, 'commits'], [t.tests, 'automated tests'], [t.loc, 'lines of source']]

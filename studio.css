@@ -1,4 +1,4 @@
-/* Home page. Ink on paper, one serif, one sans, hairlines. Only motion: startup frames widen on scroll, menu links glide. Follows the system theme. */
+/* Home page. Ink on paper, one serif, one sans, hairlines. Only motion: the receipt prints, startup frames widen on scroll, menu links glide. Follows the system theme. */
 :root {
     color-scheme: light dark;
     --paper: #FAF9F6; --tint: #F1EFE8; --ink: #1C1A18; --soft: #5E5A53; --line: #E0DCD2;
@@ -36,6 +36,41 @@ h1 { font-size: clamp(40px, 5.4vw, 64px); line-height: 1.06; letter-spacing: -.0
 .lede { font-size: 20px; line-height: 1.5; color: var(--soft); max-width: 35em; margin-top: 28px; text-wrap: pretty; }
 .lede a { color: var(--ink); white-space: nowrap; }
 
+/* Receipt printer. The slip sits finished in the page; studio.js feeds it out of the slot line by line. */
+.press { --shell: #E6E1D5; --lip: #CFC8B8; --slip: #fff; --screen: #1C1A18; --glow: #F6F2E8; width: 240px; margin: 56px auto 0; position: relative; }
+@media (prefers-color-scheme: dark) { .press { --shell: #45413B; --lip: #2E2B27; --slip: #F3F0E9; --screen: #141311; } }
+.press::before { content: ""; position: absolute; inset: auto 12px 108px; height: 26px; border-radius: 12px 12px 0 0; background: var(--lip); }
+.feed { position: relative; overflow: hidden; padding: 12px 20px 0; margin-bottom: -10px; filter: drop-shadow(0 0 1px rgb(28 26 24 / .35)) drop-shadow(0 2px 8px rgb(28 26 24 / .1)); }
+.slip { background: var(--slip); color: #1C1A18; padding: 22px 16px 14px; font: 400 12px/1.75 ui-monospace, "SF Mono", Menlo, Consolas, monospace; clip-path: polygon(0 5px, 4% 0, 8% 5px, 12% 0, 16% 5px, 20% 0, 24% 5px, 28% 0, 32% 5px, 36% 0, 40% 5px, 44% 0, 48% 5px, 52% 0, 56% 5px, 60% 0, 64% 5px, 68% 0, 72% 5px, 76% 0, 80% 5px, 84% 0, 88% 5px, 92% 0, 96% 5px, 100% 0, 100% 100%, 0 100%); }
+.slip li { display: flex; justify-content: space-between; }
+.slip .slip-head { justify-content: center; font-weight: 600; padding-bottom: 8px; margin-bottom: 8px; border-bottom: 1px dashed #A29C90; }
+.slip .slip-total { flex-direction: column; align-items: center; margin-top: 8px; padding-top: 10px; border-top: 1px dashed #A29C90; }
+.slip strong { font: 400 72px/.95 var(--serif); letter-spacing: -.03em; font-variant-numeric: lining-nums; }
+.printer { position: relative; display: block; width: 100%; padding: 0; border: 0; border-radius: 26px; background: none; cursor: pointer; }
+.printer:disabled { cursor: default; }
+.printer svg { display: block; width: 100%; }
+.p-body { fill: var(--shell); } .p-foot { fill: var(--lip); } .p-slot, .p-face { fill: var(--screen); }
+.p-eyes { fill: var(--glow); transform-box: fill-box; transform-origin: center; transition: transform .25s; }
+.p-smile, .p-happy, .p-vent { fill: none; stroke: var(--glow); stroke-width: 4; stroke-linecap: round; }
+.p-vent { stroke: var(--lip); }
+.p-happy, .press.done .p-eyes { visibility: hidden; }
+.press.done .p-happy { visibility: visible; }
+.p-led { fill: var(--lip); }
+.press.printing .p-led { fill: #3FAE6B; }
+.press.printing .p-eyes { transform: translateY(-7px); }
+.press.printing .p-smile { visibility: hidden; }
+@media (prefers-reduced-motion: no-preference) {
+    .press.printing .printer { animation: hum .14s linear infinite; }
+    .p-eyes { animation: blink 4s 3; }
+    .printer:active svg { transform: translateY(2px); }
+}
+@keyframes hum { 25% { transform: translate(.6px, .4px); } 75% { transform: translate(-.6px, 0); } }
+@keyframes blink { 0%, 94%, 100% { scale: 1; } 97% { scale: 1 .1; } }
+@media (min-width: 861px) {
+    .hero { display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 56px; align-items: center; }
+    .press { margin: -64px 0; }
+}
+
 section:not(.hero) { padding-bottom: 128px; }
 h2 { font-size: 36px; line-height: 1.15; letter-spacing: -.018em; margin-bottom: 28px; }
 h2.next { margin-top: 104px; }
@@ -49,7 +84,8 @@ h3 { font-size: 17px; font-weight: 600; line-height: 1.4; letter-spacing: -.005e
 .cards { display: grid; gap: 24px; }
 .card { --edge: max(24px, (100% - 1120px) / 2); --pad: 56px; position: relative; padding: var(--pad) calc(var(--edge) + var(--pad)); display: grid; grid-template-columns: 5fr 9fr; gap: 56px; align-items: center; }
 .card::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--tint); --glide: var(--clip); clip-path: inset(0 calc(max(24px, (100% - 1120px) / 2) * var(--glide)) round calc(16px * var(--glide))); }
-.card img { border-radius: 8px; order: 1; }
+.card img { border-radius: 8px; }
+.shot { order: 1; border-radius: 8px; }
 .card h3 { font: 400 36px/1.15 var(--serif); letter-spacing: -.018em; margin-bottom: 14px; }
 .card p { color: var(--soft); text-wrap: pretty; }
 .card .facts { color: var(--ink); margin: 18px 0 20px; }
@@ -104,7 +140,7 @@ a.row:hover h3 { text-decoration-color: currentColor; }
     h2 { font-size: 30px; }
     h2.next { margin-top: 72px; }
     .card { --pad: 20px; grid-template-columns: minmax(0, 1fr); gap: 24px; }
-    .card img { order: 0; }
+    .shot { order: 0; }
     .card h3 { font-size: 30px; }
     .nums { grid-template-columns: 1fr 1fr; margin-top: 64px; }
     .nums dd { font-size: 34px; }

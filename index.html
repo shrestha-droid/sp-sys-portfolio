@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shrestha Pandey · AI Systems Engineer, Open Source Contributor, Founder</title>
-    <meta name="description" content="Shrestha Pandey builds AI systems where being wrong is expensive. Founder of Branch HQ and Orgram, 17 open-source pull requests merged, 16 projects with 2,000+ automated tests.">
+    <meta name="description" content="Shrestha Pandey builds AI systems where being wrong is expensive. Founder of Branch HQ and Orgram, 21 open-source pull requests merged, 16 projects with 2,000+ automated tests.">
     <meta name="color-scheme" content="light dark">
     <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#1A1917" media="(prefers-color-scheme: dark)">
@@ -12,7 +12,7 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Shrestha Pandey · AI Systems Engineer, Open Source Contributor, Founder">
-    <meta property="og:description" content="AI systems where being wrong is expensive. Founder of Branch HQ and Orgram; 17 merged open-source pull requests.">
+    <meta property="og:description" content="AI systems where being wrong is expensive. Founder of Branch HQ and Orgram; 21 merged open-source pull requests.">
     <meta property="og:url" content="https://sp-sys-portfolio.vercel.app/">
     <meta property="og:image" content="https://sp-sys-portfolio.vercel.app/og.png">
     <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -36,15 +36,44 @@
 
     <main id="main">
         <section class="hero wrap" id="top">
+            <div>
             <h1>I build AI systems where being wrong is expensive.</h1>
             <p class="lede">I'm an AI systems engineer, open source contributor and founder of <a href="https://branchhq.online">Branch HQ</a> and <a href="https://orgram.online">Orgram</a>. Second-year computer science student, based in Delhi.</p>
+            </div>
+            <div class="press">
+                <div class="feed">
+                    <ul class="slip" aria-label="Open source receipt">
+                        <li class="slip-head">Open source</li>
+                        <li><span>hls4ml</span><span>9</span></li>
+                        <li><span>cve-bin-tool</span><span>7</span></li>
+                        <li><span>Apache Beam</span><span>2</span></li>
+                        <li><span>Grype</span><span>1</span></li>
+                        <li><span>UnifiedLogs</span><span>1</span></li>
+                        <li><span>sbi</span><span>1</span></li>
+                        <li class="slip-total"><strong>21</strong> pull requests merged</li>
+                    </ul>
+                </div>
+                <button class="printer" type="button" aria-label="Print the receipt again" disabled>
+                    <svg viewBox="0 0 240 124" aria-hidden="true">
+                        <path class="p-foot" d="M40 112h28v8a4 4 0 0 1-4 4H44a4 4 0 0 1-4-4zM172 112h28v8a4 4 0 0 1-4 4h-20a4 4 0 0 1-4-4z"/>
+                        <rect class="p-body" width="240" height="116" rx="26"/>
+                        <rect class="p-slot" x="16" y="7" width="208" height="5" rx="2.5"/>
+                        <rect class="p-face" x="58" y="28" width="124" height="66" rx="20"/>
+                        <g class="p-eyes"><rect x="88" y="46" width="11" height="17" rx="5.5"/><rect x="141" y="46" width="11" height="17" rx="5.5"/></g>
+                        <path class="p-happy" d="M85 59q8.5-13 17 0M138 59q8.5-13 17 0"/>
+                        <path class="p-smile" d="M112 70q8 8 16 0"/>
+                        <circle class="p-led" cx="208" cy="48" r="5"/>
+                        <path class="p-vent" d="M26 48h14M26 60h14M26 72h14M201 72h14"/>
+                    </svg>
+                </button>
+            </div>
         </section>
 
         <section id="work">
             <h2 class="wrap">Startups</h2>
             <div class="cards">
                     <article class="card">
-                        <img src="media/branch-hq-site.webp" alt="Branch HQ home page" width="1440" height="900">
+                        <a class="shot" href="https://branchhq.online"><img src="media/branch-hq-site.webp" alt="Branch HQ home page" width="1440" height="900"></a>
                         <div>
                         <h3>Branch HQ</h3>
                         <p>AI writes the code, your auditors get the proof. Every change reaches the repository as a pull request carrying the scan, tests, review, model and approver.</p>
@@ -53,7 +82,7 @@
                         </div>
                     </article>
                     <article class="card">
-                        <img src="media/orgram.webp" alt="Orgram home page" width="1440" height="900">
+                        <a class="shot" href="https://orgram.online"><img src="media/orgram.webp" alt="Orgram home page" width="1440" height="900"></a>
                         <div>
                         <h3>Orgram</h3>
                         <p>One memory for you, your team and your AI tools. Every answer shows who owns the fact, where it came from and who approved it.</p>
@@ -79,10 +108,10 @@
 
         <section class="wrap" id="open-source">
             <h2>Open source</h2>
-            <p class="intro">Seventeen pull requests merged into projects other people depend on. <a href="https://github.com/search?q=author%3Ashrestha-droid+is%3Apr+is%3Amerged+-user%3Ashrestha-droid&amp;type=pullrequests">See them on GitHub</a></p>
+            <p class="intro">Twenty-one pull requests merged into projects other people depend on. <a href="https://github.com/search?q=author%3Ashrestha-droid+is%3Apr+is%3Amerged+-user%3Ashrestha-droid&amp;type=pullrequests">See them on GitHub</a></p>
             <ul class="rows">
                     <li class="row"><h3>cve-bin-tool<small>OpenSSF CVE scanner, 1.8k stars</small></h3><p>Fixed packages it silently missed (-r includes, extras, npm aliases) and wrong go.mod and git-URL versions. Added a warning when the NVD feed is stale.</p><span class="side">7 merged</span></li>
-                    <li class="row"><h3>hls4ml<small>Neural networks on FPGAs, 2.3k stars</small></h3><p>Fixed PyTorch flatten, squeeze and PReLU (and an out-of-bounds read) and ONNX MatMul. A LayerNorm that was wrong by up to 4.87 is now rejected.</p><span class="side">5 merged</span></li>
+                    <li class="row"><h3>hls4ml<small>Neural networks on FPGAs, 2.3k stars</small></h3><p>Fixed PyTorch flatten, squeeze and PReLU (and an out-of-bounds read) and ONNX MatMul. A LayerNorm that was wrong by up to 4.87 is now rejected.</p><span class="side">9 merged</span></li>
                     <li class="row"><h3>Apache Beam<small>Batch and streaming, 8.7k stars</small></h3><p>Fixed a window overlap check and a wrong missing-file error.</p><span class="side">2 merged</span></li>
                     <li class="row"><h3>macos-UnifiedLogs<small>Mandiant, part of Google</small></h3><p>Fixed two denial-of-service risks: an endless read loop and uncapped LZ4 decompression.</p><span class="side">1 merged</span></li>
                     <li class="row"><h3>Grype<small>Vulnerability scanner, 13k stars</small></h3><p>Fixed JVM versions that parsed as all zeros.</p><span class="side">1 merged</span></li>
